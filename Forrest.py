@@ -1,0 +1,1 @@
+print("You have chosen to play as Forrest Waldron.")

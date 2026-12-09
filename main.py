@@ -1,3 +1,4 @@
+import sys
 import textwrap
 
 intro = [
@@ -13,6 +14,9 @@ journal_entries = [
     "March 27, 2011: Today we found a cave with some strange lock shaped holes in the walls. Tomorrow we will get the lights and other equiment set up in the cave.",
     "March 28, 2011: We have set up the lights and other equipment in the cave. We are now ready to explore the cave and see what we can find.",
 ]
+
+if sys.stdout.isatty():
+    print("\033[2J\033[3J\033[H", end="")
 
 print("MISSION TO EUROPA")
 print("=================")

@@ -1,1 +1,0 @@
-print("You have chosen to play as Joe Bartolozzi.")

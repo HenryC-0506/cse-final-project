@@ -13,6 +13,14 @@ journal_entries = [
     "March 26, 2011: We have found some signs of  life on Jupiter's moon Europa. We are hopeful to discover more about these life forms as we explore.",
     "March 27, 2011: Today we found a cave with some strange lock shaped holes in the walls. Tomorrow we will get the lights and other equiment set up in the cave.",
     "March 28, 2011: We have set up the lights and other equipment in the cave. We are now ready to explore the cave and see what we can find.",
+    "March 29, 2011: We are now starting to explore the cave and we hear strange clicking noises , which leads us to go back to the ship and gather more equipment.",
+    "March 30, 2011: We have gathered more equipment and descend deeper into the cave, but then Mateo got separated from the rest of the crew.",
+    "March 31, 2011: As we explore deeper into the cave we hear Mateo scream's , but moments later we see him walk out of the cave unharmed.",
+    "April 1st, 2011: As Mateo comes back we notice he is acting a bit off.",
+    "April 2nd, 2011: The crew goes back to the ship , and now we are spending the day resting and refueling our energy.",
+    "April 3rd, 2011: We then wake up to a strange clicking sound , then Mateo goes to investigate the sound.",
+    "April 4th, 2011: It's already been a day and Mateo still hasn't returned so pack our equipment and head out the next day.",
+    
 ]
 
 if sys.stdout.isatty():

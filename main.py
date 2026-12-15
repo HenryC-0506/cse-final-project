@@ -1,6 +1,10 @@
 import sys
 import textwrap
 
+import fight
+import hide
+import run
+
 intro = [
     "Darren Watkins Jr., Mateo O'Algo, Forrest Waldron, Joe Bartolozzi, and Case Baker set of on their misson to Jupiters moon Europa to investigate the possibility of life existing beneath its icy surface.",
     "As a private journalist, you tag along on the mission to document the journey and findings of these five astronauts.",
@@ -21,11 +25,9 @@ journal_entries = [
     "April 3, 2011: We then wake up to a strange clicking sound , then Mateo goes to investigate the sound.",
     "April 4, 2011: It's already been a day and Mateo still hasn't returned so we pack our equipment and head out the next day.",
     "April 5, 2011: A whole day of searching for Mateo has turned up empty.",
-    "April 6, 2011: While searching for Mateo, Case sees what he thinks is a sparkly block of cheese."
-    "April 7, 2011: After making camp, we decide to investigate 'The big cheese.' As we get closer we realize these arent sparkles, they're keys?!"
-    "April 8, 2011: We ran back to the ship, weaving through rocks, and once we were there we had a choice to make: Fight, Run, or Hide"
-    
-    
+    "April 6, 2011: While searching for Mateo, Case sees what he thinks is a sparkly block of cheese.",
+    "April 7, 2011: After making camp, we decide to investigate 'The big cheese.' As we get closer we realize these arent sparkles, they're keys?!",
+    "April 8, 2011: We ran back to the ship, weaving through rocks, and once we were there we had a choice to make:",
 ]
 
 if sys.stdout.isatty():
@@ -44,5 +46,17 @@ input("Press Enter to continue to the journal...")
 for index, entry in enumerate(journal_entries):
     print(textwrap.fill(entry, width=72))
     print()
+    if entry.startswith("April 8, 2011"):
+        choices = {
+            "fight": fight,
+            "run": run,
+            "hide": hide,
+        }
+        choice = input("Fight, Run, or Hide: ").strip().lower()
+        while choice not in choices:
+            choice = input("Please choose Fight, Run, or Hide: ").strip().lower()
+        print()
+        choices[choice].continue_story()
+        print()
     if index < len(journal_entries) - 1:
         input("Press Enter to continue...")

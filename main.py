@@ -16,10 +16,15 @@ journal_entries = [
     "March 29, 2011: We are now starting to explore the cave and we hear strange clicking noises , which leads us to go back to the ship and gather more equipment.",
     "March 30, 2011: We have gathered more equipment and descend deeper into the cave, but then Mateo got separated from the rest of the crew.",
     "March 31, 2011: As we explore deeper into the cave we hear Mateo scream's , but moments later we see him walk out of the cave unharmed.",
-    "April 1st, 2011: As Mateo comes back we notice he is acting a bit off.",
-    "April 2nd, 2011: The crew goes back to the ship , and now we are spending the day resting and refueling our energy.",
-    "April 3rd, 2011: We then wake up to a strange clicking sound , then Mateo goes to investigate the sound.",
-    "April 4th, 2011: It's already been a day and Mateo still hasn't returned so pack our equipment and head out the next day.",
+    "April 1, 2011: As Mateo comes back we notice he is acting a bit off.",
+    "April 2, 2011: The crew goes back to the ship , and now we are spending the day resting and refueling our energy.",
+    "April 3, 2011: We then wake up to a strange clicking sound , then Mateo goes to investigate the sound.",
+    "April 4, 2011: It's already been a day and Mateo still hasn't returned so we pack our equipment and head out the next day.",
+    "April 5, 2011: A whole day of searching for Mateo has turned up empty.",
+    "April 6, 2011: While searching for Mateo, Case sees what he thinks is a sparkly block of cheese."
+    "April 7, 2011: After making camp, we decide to investigate 'The big cheese.' As we get closer we realize these arent sparkles, they're keys?!"
+    "April 8, 2011: We ran back to the ship, weaving through rocks, and once we were there we had a choice to make: Fight, Run, or Hide"
+    
     
 ]
 
